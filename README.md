@@ -2,7 +2,7 @@
 
 Soy egresado de Computación e Informática en Cibertec, con enfoque en desarrollo Backend y Fullstack. Me interesa construir soluciones web con buenas prácticas de arquitectura, pruebas y despliegue en la nube.
 
-📍 Lima, Perú · 📧 [chanderquichiz@outlook.com](mailto:chanderquichiz@outlook.com) · 🔗 [LinkedIn](https://linkedin.com/in/luis-alexander-paredes-quichiz) · 💻 [GitHub](https://github.com/ChanderQuichiz)
+📍 Lima, Perú · 📧 [chanderquichiz@outlook.com](mailto:chanderquichiz@outlook.com) · 🔗 [LinkedIn](https://linkedin.com/in/luis-alexander-paredes-quichiz) · 💻 [GitHub](https://github.com/ChanderQuichiz) · 🌐 [Portafolio](https://d1jmomq62bcj7n.cloudfront.net)
 
 ## 🚀 Stack tecnológico
 
